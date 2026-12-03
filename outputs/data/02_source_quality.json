@@ -1,0 +1,44 @@
+{
+  "by_source": [
+    {
+      "source": "paid_social",
+      "n": 2928,
+      "ev": 495.5
+    },
+    {
+      "source": "email_program",
+      "n": 2317,
+      "ev": 727.9
+    },
+    {
+      "source": "content_syndication",
+      "n": 2391,
+      "ev": 787.8
+    },
+    {
+      "source": "linkedin",
+      "n": 2868,
+      "ev": 990.0
+    },
+    {
+      "source": "paid_search",
+      "n": 3265,
+      "ev": 1052.2
+    },
+    {
+      "source": "organic",
+      "n": 1928,
+      "ev": 1068.6
+    },
+    {
+      "source": "webinar",
+      "n": 2751,
+      "ev": 1283.3
+    },
+    {
+      "source": "referral",
+      "n": 1552,
+      "ev": 1848.5
+    }
+  ]
+}

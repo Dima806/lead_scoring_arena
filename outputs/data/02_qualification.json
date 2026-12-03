@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "Rejected": 12785,
+    "Qualified": 7215
+  },
+  "reasons": {
+    "weak_authority": 5846,
+    "weak_budget": 3044,
+    "weak_need": 2067,
+    "weak_timeline": 1828
+  }
+}

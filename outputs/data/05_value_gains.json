@@ -1,0 +1,8 @@
+{
+  "area_under_curve": {
+    "oracle": 0.77694,
+    "expected_value": 0.689369,
+    "probability": 0.440981,
+    "random": 0.497701
+  }
+}

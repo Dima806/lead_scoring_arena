@@ -1,0 +1,12 @@
+{
+  "headline_k": 400,
+  "frac_of_oracle": {
+    "oracle": 1.0,
+    "expected_value": 0.564,
+    "ltv_only": 0.562,
+    "probability": 0.193,
+    "bant": 0.414,
+    "random": 0.177
+  },
+  "ev_over_prob": 2.928092
+}
